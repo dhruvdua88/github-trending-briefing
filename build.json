@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T17:07:02+05:30",
-  "date": "2026-12-29",
-  "commit": "594ac12c54986fbf130a90d205f1af353118d438",
-  "run_url": "https://github.com/dhruvdua88/github-trending-briefing/actions/runs/52512256805",
+  "generated_at": "2026-12-30T16:44:13+05:30",
+  "date": "2026-12-30",
+  "commit": "0b897f6244f6b1f232be83c392a40911af1c8325",
+  "run_url": "https://github.com/dhruvdua88/github-trending-briefing/actions/runs/52738240422",
   "status": "ok",
   "degraded": [],
   "boards": {
-    "today": 11,
-    "week": 18,
+    "today": 16,
+    "week": 13,
     "month": 23
   },
-  "cards_written_up": 29,
+  "cards_written_up": 27,
   "one_liners": 16,
   "hacker_news": {
     "count": 8,
@@ -19,27 +19,27 @@
   "sources": {
     "trending-daily": {
       "url": "https://github.com/trending?since=daily",
-      "sha256": "c3f828d6d5e4bc21e2aa5e5a27e1d077a8ff1b6c250f5e67fc92825b6e668c2b",
-      "bytes": 547738,
-      "stored": "archive/raw/2026-12-29/trending-daily.html.gz"
+      "sha256": "7096f66e506d111e819332c186d9c7ce3b640eac119f889b591c3283bb27afaa",
+      "bytes": 608986,
+      "stored": "archive/raw/2026-12-30/trending-daily.html.gz"
     },
     "trending-weekly": {
       "url": "https://github.com/trending?since=weekly",
-      "sha256": "404440e84c126b59187aeebdc19fdd7781497f4ebee5b99112ac6f2f1dfe871e",
-      "bytes": 627954,
-      "stored": "archive/raw/2026-12-29/trending-weekly.html.gz"
+      "sha256": "7d26a0cc982b40a498defad81a04271469f97b030a85173cc1573ddb7009f894",
+      "bytes": 575429,
+      "stored": "archive/raw/2026-12-30/trending-weekly.html.gz"
     },
     "trending-monthly": {
       "url": "https://github.com/trending?since=monthly",
-      "sha256": "6d6824a8b92e933c7c773e7f20d6bd9560363db33d16d3bed7b91a01acaf0b1f",
-      "bytes": 687379,
-      "stored": "archive/raw/2026-12-29/trending-monthly.html.gz"
+      "sha256": "f8313f2b7093fddb1268407368605a7de7bf8c4192749174462402c9e0254cf1",
+      "bytes": 691026,
+      "stored": "archive/raw/2026-12-30/trending-monthly.html.gz"
     },
     "hacker-news": {
       "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-      "sha256": "1207f63a018fe54aaf3d2f0718aab6398499d6fc8855ce96b4c57406268be1fc",
-      "bytes": 2358,
-      "stored": "archive/raw/2026-12-29/hacker-news.json.gz"
+      "sha256": "dc7189f89ff367e3e21e22a3a94e300d6f35f4779ebc8fa098252b9c6b988d08",
+      "bytes": 2516,
+      "stored": "archive/raw/2026-12-30/hacker-news.json.gz"
     }
   }
 }
